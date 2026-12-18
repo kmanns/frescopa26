@@ -70,11 +70,19 @@ export async function fetchLanguages(fetcher = fetch) {
   return parseLanguageRows(await fetchSheet(LANGUAGE_SHEET_PATH, fetcher, 'Language sheet'));
 }
 
+// Used when the site has no language sheet yet: a single English site at /.
+export const DEFAULT_LANGUAGES = [{
+  prefix: '', code: 'en', translations: { en: { label: 'English', tagline: '' } },
+}];
+
 export function loadLanguages() {
   if (!languageRequest) {
     languageRequest = fetchLanguages().catch((error) => {
+      // retry on the next call; render English only for this one
       languageRequest = undefined;
-      throw error;
+      // eslint-disable-next-line no-console
+      console.warn(`${error.message} Using English only.`);
+      return DEFAULT_LANGUAGES;
     });
   }
   return languageRequest;

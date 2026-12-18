@@ -1,31 +1,35 @@
 /*
- * Frescopa Atelier brand tokens
- * Extracted from the source site (shared/tokens.css + atelier.css).
+ * Fréscopa brand tokens
+ * Colours and type from frescopa.coffee (maroon, teal, amber, cream; Baskerville
+ * headings), modernized.
  * These mirror the original custom-property names so block CSS can reuse them.
  */
 
 :root {
-  /* Brand colors (oklch, matching source) */
-  --burgundy: oklch(34% 0.093 25deg);
-  --burgundy-deep: oklch(27.5% 0.082 26deg);
-  --terracotta: oklch(60.5% 0.116 44deg);
-  --terracotta-deep: oklch(51.5% 0.108 40deg);
-  --terracotta-fill: oklch(60.5% 0.116 44deg / 22%);
-  --amber: oklch(79% 0.128 74deg);
-  --amber-soft: oklch(86.5% 0.083 80deg);
-  --teal: oklch(55% 0.05 205deg);
-  --paper: oklch(97% 0.010 82deg);
-  --paper-2: oklch(94.8% 0.015 78deg);
-  --paper-3: oklch(91.8% 0.020 74deg);
-  --sand: oklch(88.4% 0.025 71deg);
-  --line: oklch(85.5% 0.018 68deg);
-  --ink: oklch(26.2% 0.021 52deg);
-  --ink-soft: oklch(43% 0.022 52deg);
-  --charcoal: oklch(22.2% 0.016 52deg);
-  --charcoal-2: oklch(28.2% 0.020 50deg);
-  --line-dark: oklch(40% 0.020 55deg);
-  --cream: oklch(94.5% 0.016 80deg);
-  --cream-soft: oklch(79.5% 0.021 78deg);
+  /* Brand colors: Fréscopa (frescopa.coffee) palette, modernized.
+     Token names are shared with the block CSS: "terracotta" is the action
+     colour (Fréscopa teal), "burgundy" the brand maroon. */
+  --burgundy: #58181d;
+  --burgundy-deep: #3f1014;
+  --red: #a33533;
+  --terracotta: #00647d;
+  --terracotta-deep: #004c5f;
+  --terracotta-fill: rgb(0 100 125 / 14%);
+  --amber: #eaa33a;
+  --amber-soft: #f6d79e;
+  --teal: #00647d;
+  --paper: #fdfaf5;
+  --paper-2: #f6efe3;
+  --paper-3: #efe3d0;
+  --sand: #e6d6bd;
+  --line: #e4d8c6;
+  --ink: #3b1417;
+  --ink-soft: #6e4b47;
+  --charcoal: #2a0c0f;
+  --charcoal-2: #3f1519;
+  --line-dark: #5e3337;
+  --cream: #f3ece0;
+  --cream-soft: #cdb8a3;
   --bg: var(--paper);
   --fg: var(--ink);
   --accent: var(--terracotta);
@@ -38,21 +42,21 @@
   --link-hover-color: var(--terracotta-deep);
 
   /* Fonts */
-  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-display: "Libre Baskerville", baskerville, georgia, serif;
   --font-body: "Hanken Grotesk", system-ui, sans-serif;
-  --heading-font-family: "Schibsted Grotesk", system-ui, sans-serif;
+  --heading-font-family: "Libre Baskerville", baskerville, georgia, serif;
   --body-font-family: "Hanken Grotesk", system-ui, sans-serif;
 
   /* Type scale (fluid, matching source) */
 
   /* Eyebrows (the line above a heading) and card labels: sentence case, set in the
      display face, so they read as part of the headline rather than a stamped tag. */
-  --fs-eyebrow: 1rem;
-  --eyebrow-font: var(--font-display);
+  --fs-eyebrow: 0.8125rem;
+  --eyebrow-font: var(--font-body);
   --eyebrow-weight: 600;
-  --label-case: none;
+  --label-case: uppercase;
   --fs-label: 0.8125rem;
-  --tracking-label: 0;
+  --tracking-label: 0.12em;
 
   /* Small UI tags that stay in capitals (badges, chips, meta) */
   --fs-caps: 0.75rem;
@@ -73,11 +77,11 @@
   --heading-size-m: var(--fs-h4);
   --heading-size-s: var(--fs-body);
   --heading-size-xs: var(--fs-sm);
-  --lh-tight: 1.03;
+  --lh-tight: 1.1;
   --lh-snug: 1.15;
   --lh-body: 1.62;
-  --tracking-eyebrow: -0.005em;
-  --tracking-tight: -0.02em;
+  --tracking-eyebrow: 0.14em;
+  --tracking-tight: -0.01em;
 
   /* Spacing */
   --space-3xs: 0.25rem;
@@ -95,6 +99,7 @@
   --content-narrow: 760px;
   --gutter: clamp(1.25rem, 0.4rem + 3vw, 3rem);
   --nav-height: 72px;
+  --promo-height: 52px;
 
   /* Radii */
   --r-sm: 8px;
@@ -114,4 +119,10 @@
   --dur-1: 0.35s;
   --dur-2: 0.6s;
   --dur-3: 0.9s;
+}
+
+@media (width >= 600px) {
+  :root {
+    --promo-height: 36px;
+  }
 }

@@ -1,0 +1,556 @@
+{
+  "currency": "USD",
+  "categories": [
+    {
+      "id": "bagged-coffee",
+      "label": "Bagged Coffee",
+      "page": "/coffee"
+    },
+    {
+      "id": "coffee-pods",
+      "label": "Coffee Pods",
+      "page": "/coffee"
+    },
+    {
+      "id": "coffee-machines",
+      "label": "Coffee Machines",
+      "page": "/machines"
+    },
+    {
+      "id": "tea",
+      "label": "Tea",
+      "page": "/tea"
+    },
+    {
+      "id": "accessories",
+      "label": "Accessories",
+      "page": "/accessories"
+    }
+  ],
+  "products": [
+    {
+      "sku": "HBDR212",
+      "name": "House Blend - Dark Roast",
+      "slug": "house-blend-dark-roast",
+      "category": "bagged-coffee",
+      "price": 14.99,
+      "regularPrice": 14.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/hbdr212.webp",
+      "badge": "",
+      "shortDescription": "A bold blend of Arabica and Robusta beans, offering a deep taste with notes of dark chocolate, toasted nuts, and a hint of smokiness",
+      "description": "A masterfully crafted blend that delivers a bold and intense coffee experience. This exceptional dark roast is made from the finest Arabica and Robusta beans, carefully selected and roasted to perfection to bring out their rich and robust flavors. The House Blend Dark Roast offers a deep, full-bodied taste with notes of dark chocolate, toasted nuts, and a hint of smokiness, creating a complex and satisfying flavor profile. Each bag is meticulously sealed to preserve the freshness and quality of the beans, ensuring that every cup you brew is as delightful as the first. Whether you're enjoying a strong morning coffee or a rich after-dinner espresso, our House Blend Dark Roast Bagged Coffee promises to elevate your coffee moments with its exquisite taste and invigorating aroma.",
+      "attributes": [
+        {
+          "label": "Roast",
+          "value": "Dark"
+        },
+        {
+          "label": "Intensity",
+          "value": "9 / 10"
+        },
+        {
+          "label": "Tasting notes",
+          "value": "Dark chocolate, toasted nuts, smoke"
+        },
+        {
+          "label": "Size",
+          "value": "12 oz whole bean"
+        }
+      ]
+    },
+    {
+      "sku": "HBEX213",
+      "name": "House Blend - Expresso",
+      "slug": "house-blend-expresso",
+      "category": "bagged-coffee",
+      "price": 14.99,
+      "regularPrice": 14.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/hbex213.webp",
+      "badge": "New",
+      "shortDescription": "A rich and full-bodied coffee experience with notes of dark chocolate, caramel, and nuttiness, ensuring every cup is delightful and aromatic.",
+      "description": "A meticulously crafted blend that embodies the perfect balance of flavor and aroma. This exceptional espresso blend combines the finest Arabica and Robusta beans, roasted to perfection to deliver a rich and full-bodied coffee experience. The House Blend offers a harmonious fusion of bold and smooth flavors, with notes of dark chocolate, caramel, and a hint of nuttiness, creating a complex and satisfying taste profile. Each bag is carefully sealed to preserve the freshness and quality of the beans, ensuring that every cup you brew is as delightful as the first. Whether you're enjoying a morning espresso shot or a creamy latte, our House Blend Espresso Bagged Coffee promises to elevate your coffee moments with its exquisite taste and invigorating aroma.",
+      "attributes": [
+        {
+          "label": "Roast",
+          "value": "Espresso"
+        },
+        {
+          "label": "Intensity",
+          "value": "10 / 10"
+        },
+        {
+          "label": "Tasting notes",
+          "value": "Cocoa, molasses, dried cherry"
+        },
+        {
+          "label": "Size",
+          "value": "12 oz whole bean"
+        }
+      ]
+    },
+    {
+      "sku": "HBMR211",
+      "name": "House Blend - Medium Roast",
+      "slug": "house-blend-medium-roast",
+      "category": "bagged-coffee",
+      "price": 14.99,
+      "regularPrice": 14.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/hbmr211.webp",
+      "badge": "Bestseller",
+      "shortDescription": "A smooth and bold notes of caramel, toasted nuts, and fruitiness, ensuring a flavorful and aromatic coffee experience.",
+      "description": "A perfectly balanced blend that offers a delightful coffee experience. This medium roast is crafted from the finest Arabica and Robusta beans, carefully selected and roasted to bring out their natural flavors. The House Blend Medium Roast features a harmonious combination of smooth and bold notes, with hints of caramel, toasted nuts, and a touch of fruitiness",
+      "attributes": [
+        {
+          "label": "Roast",
+          "value": "Medium"
+        },
+        {
+          "label": "Intensity",
+          "value": "6 / 10"
+        },
+        {
+          "label": "Tasting notes",
+          "value": "Caramel, milk chocolate, toasted almond"
+        },
+        {
+          "label": "Size",
+          "value": "12 oz whole bean"
+        }
+      ]
+    },
+    {
+      "sku": "POD311",
+      "name": "Morning Muse - Light Roast",
+      "slug": "morning-muse-light-roast",
+      "category": "coffee-pods",
+      "price": 3.99,
+      "regularPrice": 3.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/pod311.webp",
+      "badge": "Bestseller",
+      "shortDescription": "A Colombian roast with caramel, chocolate, and cherry flavor.",
+      "description": "Discover the exquisite taste of our Colombian roast, a coffee that embodies the rich and vibrant flavors of Colombia's finest beans. This exceptional roast is infused with the delightful notes of caramel, chocolate, and cherry, creating a harmonious blend that is both indulgent and invigorating. The smooth caramel adds a touch of sweetness, while the rich chocolate provides a deep, velvety undertone. The subtle hint of cherry brings a fruity brightness that perfectly balances the overall flavor profile. Each sip of this Colombian roast offers a luxurious and satisfying coffee experience, making it the perfect choice for any time of day. Whether you're starting your morning or enjoying a relaxing afternoon break, this blend promises to elevate your coffee moments with its irresistible taste and aroma.",
+      "attributes": [
+        {
+          "label": "Roast",
+          "value": "Light"
+        },
+        {
+          "label": "Intensity",
+          "value": "4 / 10"
+        },
+        {
+          "label": "Tasting notes",
+          "value": "Citrus, honey, a smooth finish"
+        },
+        {
+          "label": "Pack",
+          "value": "Single pod"
+        }
+      ]
+    },
+    {
+      "sku": "POD341",
+      "name": "Midnight Oil - Dark Roast",
+      "slug": "midnight-oil-dark-roast",
+      "category": "coffee-pods",
+      "price": 3.99,
+      "regularPrice": 3.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/pod341.webp",
+      "badge": "",
+      "shortDescription": "A rich blend of Robusta beans with candied hazelnut and chocolate flavor.",
+      "description": "Experience the bold and robust flavor of our rich blend of Robusta beans, expertly crafted to deliver a truly indulgent coffee experience. Infused with the delightful notes of candied hazelnut and chocolate, this blend offers a harmonious balance of nutty sweetness and rich cocoa undertones. Each sip reveals the full-bodied character of Robusta beans, enhanced by the smooth and creamy flavors of hazelnut and chocolate, creating a luxurious and satisfying coffee that is perfect for any time of day. Whether you're enjoying a morning pick-me-up or a relaxing afternoon treat, this exquisite blend promises to elevate your coffee moments with its irresistible taste and aroma.",
+      "attributes": [
+        {
+          "label": "Roast",
+          "value": "Dark"
+        },
+        {
+          "label": "Intensity",
+          "value": "9 / 10"
+        },
+        {
+          "label": "Tasting notes",
+          "value": "Bittersweet cocoa, clove"
+        },
+        {
+          "label": "Pack",
+          "value": "Single pod"
+        }
+      ]
+    },
+    {
+      "sku": "POD351",
+      "name": "Afternoon Delight",
+      "slug": "afternoon-delight",
+      "category": "coffee-pods",
+      "price": 3.99,
+      "regularPrice": 3.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/pod351.webp",
+      "badge": "",
+      "shortDescription": "100% Arabica beans with French vanilla and caramel flavor.",
+      "description": "Indulge in the rich and aromatic experience of our 100% Arabica beans, expertly infused with the delightful flavors of French vanilla and caramel. These premium coffee beans are carefully selected and roasted to perfection, ensuring a smooth and balanced taste with every sip. The subtle sweetness of French vanilla complements the rich, buttery notes of caramel, creating a harmonious blend that is both comforting and invigorating. Whether you're starting your day or enjoying a relaxing moment, this exquisite coffee offers a luxurious and flavorful escape that will elevate your coffee-drinking experience.",
+      "attributes": [
+        {
+          "label": "Roast",
+          "value": "Medium"
+        },
+        {
+          "label": "Intensity",
+          "value": "6 / 10"
+        },
+        {
+          "label": "Tasting notes",
+          "value": "Brown sugar, hazelnut"
+        },
+        {
+          "label": "Pack",
+          "value": "Single pod"
+        }
+      ]
+    },
+    {
+      "sku": "CSM5125",
+      "name": "Fresco Original",
+      "slug": "fresco-original",
+      "category": "coffee-machines",
+      "price": 299.0,
+      "regularPrice": 299.0,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/csm5125.webp",
+      "badge": "",
+      "shortDescription": "Engineered for the discerning coffee devotee, the single-serve espresso unit merges modern elegance with artisanal precision for an effortlessly exquisite brew.",
+      "description": "The single-serve espresso machine is a perfect addition to any coffee lover's kitchen, offering convenience and quality in one compact design. It features a detachable reservoir, making it easy to fill with water and clean, ensuring that your espresso is always brewed with fresh water. The machine also includes a drip dish that can be removed for effortless cleaning, preventing any mess on your countertop. With its sleek and modern design, this espresso machine not only delivers delicious, barista-quality espresso shots but also adds a touch of elegance to your kitchen decor. Whether you're in a rush in the morning or enjoying a leisurely afternoon coffee break, this single-serve espresso machine provides a quick and easy way to enjoy your favorite espresso drinks.",
+      "attributes": [
+        {
+          "label": "Type",
+          "value": "Single-serve espresso"
+        },
+        {
+          "label": "Reservoir",
+          "value": "Detachable"
+        },
+        {
+          "label": "Finish",
+          "value": "Gloss white"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years"
+        }
+      ]
+    },
+    {
+      "sku": "CSM5131",
+      "name": "Fresco Deluxe",
+      "slug": "fresco-deluxe",
+      "category": "coffee-machines",
+      "price": 499.0,
+      "regularPrice": 499.0,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/csm5131.webp",
+      "badge": "Bestseller",
+      "shortDescription": "Triple nozzle capacity with advanced features such as timed brewing, adjustable grind coarseness, and custom drink settings.",
+      "description": "Designed to cater to all your coffee needs with its advanced features and innovative design. This coffee machine boasts a triple nozzle capacity, allowing you to brew three cups simultaneously, making it perfect for busy households or entertaining guests. The timed brewing feature ensures that your coffee is ready exactly when you need it, providing convenience and efficiency for your daily routine.\n\nWith adjustable grind coarseness, you can customize the grind size to suit your preference, ensuring the perfect cup of coffee every time. The custom drink settings allow you to personalize your coffee experience, whether you prefer a strong espresso, a smooth latte, or a frothy cappuccino. The sleek and modern design of this coffee machine, combined with its user-friendly interface, makes it a must-have for any coffee enthusiast. Enjoy barista-quality coffee in the comfort of your home with this versatile and reliable coffee machine.",
+      "attributes": [
+        {
+          "label": "Type",
+          "value": "Espresso & milk"
+        },
+        {
+          "label": "Reservoir",
+          "value": "Detachable"
+        },
+        {
+          "label": "Finish",
+          "value": "Brushed steel"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years"
+        }
+      ]
+    },
+    {
+      "sku": "CSM5148",
+      "name": "Fresco Expresso",
+      "slug": "fresco-expresso",
+      "category": "coffee-machines",
+      "price": 399.0,
+      "regularPrice": 399.0,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/csm5148.webp",
+      "badge": "",
+      "shortDescription": "Designed for connoisseurs of refined taste, the dual-nozzle system unites aesthetic sophistication with technical mastery, perfecting every bespoke coffee indulgence.",
+      "description": "Designed to elevate your coffee-making experience with its advanced features and sleek design. This coffee machine boasts a double nozzle capacity, allowing you to brew two cups simultaneously, perfect for busy mornings or entertaining guests. The advanced coarseness calibration ensures that you can customize the grind size to your preference, delivering the perfect cup of coffee every time.\r\n\r\nThe detachable frothing whisk adds a touch of luxury, enabling you to create creamy and frothy milk for lattes, cappuccinos, and other specialty drinks. The removable reservoir makes filling and cleaning a breeze, ensuring that your coffee machine is always ready for use. With its modern design and user-friendly interface, this coffee machine is a must-have for any coffee enthusiast. Enjoy barista-quality coffee in the comfort of your home with this versatile and reliable coffee machine.",
+      "attributes": [
+        {
+          "label": "Type",
+          "value": "Compact espresso"
+        },
+        {
+          "label": "Reservoir",
+          "value": "Detachable"
+        },
+        {
+          "label": "Finish",
+          "value": "Matte black"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years"
+        }
+      ]
+    },
+    {
+      "sku": "ACC341",
+      "name": "Compostable Cups",
+      "slug": "compostable-cups",
+      "category": "accessories",
+      "price": 7.99,
+      "regularPrice": 7.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/acc341.webp",
+      "badge": "",
+      "shortDescription": "Pack of 50",
+      "description": "Pack of 50",
+      "attributes": [
+        {
+          "label": "Material",
+          "value": "Plant-based PLA"
+        },
+        {
+          "label": "Pack",
+          "value": "50 cups, 8 oz"
+        },
+        {
+          "label": "Compostable",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "sku": "ACC511",
+      "name": "Azure Elegance Milk Jug",
+      "slug": "azure-elegance-milk-jug",
+      "category": "accessories",
+      "price": 9.99,
+      "regularPrice": 9.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/acc511.webp",
+      "badge": "",
+      "shortDescription": "A stylish, high-quality ceramic jug with a serene blue hue",
+      "description": "The Azure Elegance Milk Jug is a stylish and functional addition to your kitchen, featuring a serene blue hue and high-quality ceramic construction. Its sleek, ergonomic design ensures a comfortable grip and easy pouring without spills, while the wide mouth allows for effortless filling and cleaning. Perfect for serving milk with your morning cereal, coffee, or tea, this versatile jug combines timeless design with durable construction, making it both a practical choice and a stylish statement piece for everyday use or special occasions.",
+      "attributes": [
+        {
+          "label": "Material",
+          "value": "Enamelled steel"
+        },
+        {
+          "label": "Capacity",
+          "value": "12 oz"
+        },
+        {
+          "label": "Colour",
+          "value": "Azure blue"
+        }
+      ]
+    },
+    {
+      "sku": "ACC558",
+      "name": "Cappuccino Mug",
+      "slug": "cappuccino-mug",
+      "category": "accessories",
+      "price": 4.99,
+      "regularPrice": 4.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/acc558.webp",
+      "badge": "",
+      "shortDescription": "Cup & Saucer Set",
+      "description": "Cup & Saucer Set",
+      "attributes": [
+        {
+          "label": "Material",
+          "value": "Porcelain"
+        },
+        {
+          "label": "Capacity",
+          "value": "8 oz"
+        },
+        {
+          "label": "Dishwasher safe",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "sku": "ACC563",
+      "name": "Espresso Mug",
+      "slug": "espresso-mug",
+      "category": "accessories",
+      "price": 4.99,
+      "regularPrice": 4.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/acc563.webp",
+      "badge": "",
+      "shortDescription": "Cup & Saucer Set",
+      "description": "Cup & Saucer Set",
+      "attributes": [
+        {
+          "label": "Material",
+          "value": "Porcelain"
+        },
+        {
+          "label": "Capacity",
+          "value": "3 oz"
+        },
+        {
+          "label": "Dishwasher safe",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "sku": "ITT743",
+      "name": "Insulated Travel Thermos",
+      "slug": "insulated-travel-thermos",
+      "category": "accessories",
+      "price": 39.99,
+      "regularPrice": 39.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/itt743.webp",
+      "badge": "",
+      "shortDescription": "This high-quality thermos is designed to keep your beverages at the ideal temperature for hours",
+      "description": "the perfect companion for your on-the-go lifestyle. This high-quality thermos is designed to keep your beverages at the ideal temperature for hours, whether you're enjoying a hot coffee on a chilly morning or a refreshing iced tea on a warm afternoon. Made from durable stainless steel, it features double-wall insulation that ensures your drinks stay hot or cold for extended periods. The leak-proof lid provides a secure seal, preventing any spills or leaks, while the wide mouth allows for easy filling, pouring, and cleaning. With its sleek and modern design, the Insulated Travel Thermos is not only functional but also stylish, making it a must-have for your daily commute, outdoor adventures, or busy workdays. Enjoy your favorite beverages anytime, anywhere with this reliable and versatile travel thermos.",
+      "attributes": [
+        {
+          "label": "Material",
+          "value": "Double-wall stainless steel"
+        },
+        {
+          "label": "Capacity",
+          "value": "16 oz"
+        },
+        {
+          "label": "Keeps hot",
+          "value": "Up to 12 hours"
+        }
+      ]
+    },
+    {
+      "sku": "TEA103",
+      "name": "Sunrise Meadow",
+      "slug": "sunrise-meadow",
+      "category": "tea",
+      "price": 7.99,
+      "regularPrice": 7.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/tea103.webp",
+      "badge": "",
+      "shortDescription": "A soothing blend that captures the essence of a peaceful, blooming meadow.",
+      "description": "A soothing blend that captures the essence of a peaceful, blooming meadow.",
+      "attributes": [
+        {
+          "label": "Type",
+          "value": "Herbal blend"
+        },
+        {
+          "label": "Caffeine",
+          "value": "None"
+        },
+        {
+          "label": "Tasting notes",
+          "value": "Chamomile, lemongrass, honey"
+        },
+        {
+          "label": "Size",
+          "value": "20 sachets"
+        }
+      ]
+    },
+    {
+      "sku": "TEA105",
+      "name": "Mystic Serenade",
+      "slug": "mystic-serenade",
+      "category": "tea",
+      "price": 7.99,
+      "regularPrice": 7.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/tea105.webp",
+      "badge": "New",
+      "shortDescription": "A refreshing blend to start your day with a burst of energy and tranquility",
+      "description": "A refreshing blend to start your day with a burst of energy and tranquility",
+      "attributes": [
+        {
+          "label": "Type",
+          "value": "Green tea"
+        },
+        {
+          "label": "Caffeine",
+          "value": "Low"
+        },
+        {
+          "label": "Tasting notes",
+          "value": "Jasmine, pear, fresh grass"
+        },
+        {
+          "label": "Size",
+          "value": "20 sachets"
+        }
+      ]
+    },
+    {
+      "sku": "TEA106",
+      "name": "Twilight Bliss",
+      "slug": "twilight-bliss",
+      "category": "tea",
+      "price": 7.99,
+      "regularPrice": 7.99,
+      "currency": "USD",
+      "inStock": true,
+      "image": "/images/products/tea106.webp",
+      "badge": "",
+      "shortDescription": "A calming blend perfect for unwinding and relaxing in the evening",
+      "description": "A calming blend perfect for unwinding and relaxing in the evening",
+      "attributes": [
+        {
+          "label": "Type",
+          "value": "Black tea"
+        },
+        {
+          "label": "Caffeine",
+          "value": "Medium"
+        },
+        {
+          "label": "Tasting notes",
+          "value": "Vanilla, bergamot, malt"
+        },
+        {
+          "label": "Size",
+          "value": "20 sachets"
+        }
+      ]
+    }
+  ]
+}

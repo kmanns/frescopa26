@@ -5,6 +5,8 @@ import { fetchPlaceholders, CUSTOMER_PATH, CUSTOMER_LOGIN_PATH } from '../../scr
 import decorateLanguageSelector from './language-selector.js';
 import { getLanguage, loadLanguages } from '../../scripts/languages.js';
 import { loadNavigation, getNavigationTool } from './navigation.js';
+import { localPath, sitePathname } from '../../scripts/local-preview.js';
+import { isSampleCommerce } from '../../scripts/sample-commerce/store.js';
 
 // media query match that indicates mobile/tablet width
 const isDesktop = window.matchMedia('(min-width: 900px)');
@@ -237,6 +239,7 @@ async function decorateMiniCart(link) {
     // the Enter keypress that follows the keydown which opened the drawer.
     drawer.focus();
     await loadMiniCart();
+    if (isSampleCommerce()) return;
     const { publishShoppingCartViewEvent } = await import('@dropins/storefront-cart/api.js');
     publishShoppingCartViewEvent();
   }
@@ -272,6 +275,21 @@ async function decorateMiniCart(link) {
       status.textContent = updatedLabel(count);
     }
     previousCount = count;
+  }, { eager: true });
+}
+
+/**
+ * Adds a live saved-items badge to the nav's wishlist link (wishlist/data events).
+ * @param {Element} link The decorated wishlist link from the nav tools
+ */
+function decorateWishlistLink(link) {
+  const label = link.getAttribute('aria-label') || 'Wishlist';
+  link.classList.add('nav-wishlist-link');
+  events.on('wishlist/data', (data) => {
+    const count = data?.items?.length ?? 0;
+    if (count) link.dataset.count = count > 99 ? '99+' : count;
+    else delete link.dataset.count;
+    link.setAttribute('aria-label', count ? `${label}, ${count} saved ${count === 1 ? 'item' : 'items'}` : label);
   }, { eager: true });
 }
 
@@ -314,7 +332,7 @@ async function decorateAccount(link, navLabels) {
   const signIn = document.createElement('a');
   signIn.className = 'nav-account-link';
   const { pathname, search, hash } = window.location;
-  signIn.href = pathname.startsWith(`${CUSTOMER_PATH}/`)
+  signIn.href = sitePathname().startsWith(`${CUSTOMER_PATH}/`)
     ? CUSTOMER_LOGIN_PATH
     : `${CUSTOMER_LOGIN_PATH}?returnUrl=${encodeURIComponent(`${pathname}${search}${hash}`)}`;
   signIn.innerHTML = icon;
@@ -420,6 +438,12 @@ async function decorateAccount(link, navLabels) {
   signOut.addEventListener('click', async () => {
     signOut.disabled = true;
     let revoked = false;
+    if (isSampleCommerce()) {
+      const store = await import('../../scripts/sample-commerce/store.js');
+      store.signOut();
+      window.location.assign(localPath('/'));
+      return;
+    }
     try {
       const { revokeCustomerToken } = await import('@dropins/storefront-auth/api.js');
       const result = await revokeCustomerToken();
@@ -437,7 +461,7 @@ async function decorateAccount(link, navLabels) {
     }
     signOut.disabled = false;
     if (window.location.pathname.startsWith(`${CUSTOMER_PATH}/`)) {
-      window.location.assign(CUSTOMER_LOGIN_PATH);
+      window.location.assign(localPath(CUSTOMER_LOGIN_PATH));
       return;
     }
     // Update the header now (the drop-in's event may arrive later) so the
@@ -470,12 +494,17 @@ export default async function decorate(block) {
     const section = nav.children[i];
     if (section) section.classList.add(`nav-${c}`);
   });
+  // optional fourth section: a promo bar shown above the navigation
+  const promo = nav.children[3];
+  promo?.remove();
   const navLabels = nav.querySelector('.nav-tools')?.dataset || {};
   nav.dataset.openNavigation = navLabels.openNavigation || 'Open navigation';
   nav.dataset.closeNavigation = navLabels.closeNavigation || 'Close navigation';
   nav.setAttribute('aria-label', navLabels.navigationLabel || 'Main navigation');
 
   const navBrand = nav.querySelector('.nav-brand');
+  const homeLink = navBrand?.querySelector('a');
+  if (homeLink && !homeLink.textContent.trim()) homeLink.setAttribute('aria-label', 'Fréscopa home');
   const brandLink = navBrand.querySelector('.button');
   if (brandLink) {
     brandLink.className = '';
@@ -487,7 +516,7 @@ export default async function decorate(block) {
     // mark the nav link for the current site section. Choose the link whose
     // path is the longest match for the current page so a deep page like
     // /machines/atelier highlights "The Atelier" rather than "Machines".
-    const currentPath = window.location.pathname.replace(/\/+$/, '') || '/';
+    const currentPath = sitePathname().replace(/\/+$/, '') || '/';
     let currentLink = null;
     let currentLen = -1;
     navSections.querySelectorAll('a[href]').forEach((link) => {
@@ -518,6 +547,7 @@ export default async function decorate(block) {
   if (navTools) {
     const toolIcons = {
       search: '<circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2" stroke-linecap="round"></path>',
+      wishlist: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" stroke-linejoin="round"></path>',
       account: '<circle cx="12" cy="8" r="4"></circle><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6" stroke-linecap="round"></path>',
       cart: '<path d="M6 8h12l-1 11H7L6 8Z"></path><path d="M9 8a3 3 0 0 1 6 0" stroke-linecap="round"></path>',
     };
@@ -535,7 +565,9 @@ export default async function decorate(block) {
         link.addEventListener('click', async (e) => {
           e.preventDefault();
           try {
-            const { default: openSearch } = await import('../search/search.js');
+            const { default: openSearch } = isSampleCommerce()
+              ? await import('../../scripts/sample-commerce/search.js')
+              : await import('../search/search.js');
             openSearch(link);
           } catch {
             // If the search module fails to load, fall back to navigating the link.
@@ -544,9 +576,10 @@ export default async function decorate(block) {
         });
       }
       if (key === 'cart') decorateMiniCart(link);
+      if (key === 'wishlist') decorateWishlistLink(link);
       if (key === 'account') decorateAccount(link, navLabels);
     });
-    decorateLanguageSelector(navTools, languages);
+    if (languages.length > 1) decorateLanguageSelector(navTools, languages);
   }
 
   // hamburger for mobile
@@ -565,6 +598,13 @@ export default async function decorate(block) {
 
   const navWrapper = document.createElement('div');
   navWrapper.className = 'nav-wrapper';
+  if (promo) {
+    promo.className = 'nav-promo';
+    promo.querySelectorAll('.button').forEach((b) => { b.className = ''; });
+    promo.querySelectorAll('.button-container, .button-wrapper').forEach((p) => { p.className = ''; });
+    navWrapper.append(promo);
+    block.closest('header')?.classList.add('has-promo');
+  }
   navWrapper.append(nav);
   block.append(navWrapper);
 }

@@ -23,7 +23,7 @@
 
   /* fonts */
   --body-font-family: "Hanken Grotesk", system-ui, sans-serif;
-  --heading-font-family: "Schibsted Grotesk", system-ui, sans-serif;
+  --heading-font-family: "Libre Baskerville", baskerville, georgia, serif;
 
   /* body sizes */
   --body-font-size-m: 1.0625rem;
@@ -174,7 +174,7 @@ body.appear {
 }
 
 header {
-  height: var(--nav-height);
+  height: calc(var(--nav-height) + var(--promo-height));
 }
 
 header .header,
@@ -202,7 +202,7 @@ h6 {
   margin-top: 0.8em;
   margin-bottom: 0.25em;
   font-family: var(--heading-font-family);
-  font-weight: 700;
+  font-weight: 400;
   line-height: var(--lh-snug);
   letter-spacing: var(--tracking-tight);
   color: var(--burgundy);
@@ -211,7 +211,7 @@ h6 {
 
 h1 {
   font-size: var(--heading-font-size-xxl);
-  font-weight: 800;
+  font-weight: 400;
   line-height: var(--lh-tight);
   color: var(--ink);
 }
@@ -530,7 +530,7 @@ main .section.dark .default-content-wrapper p:not(
   max-width: 20ch;
   font-family: var(--font-display);
   font-size: clamp(2.2rem, 5.4vw, 4.2rem);
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.08;
   letter-spacing: var(--tracking-tight);
   color: var(--cream);
@@ -628,7 +628,7 @@ main .section.feed .default-content-wrapper > h2,
 main .section.feed .default-content-wrapper :where(.prosemirror-editor h2) {
   margin: 1rem 0 0;
   font-size: var(--fs-h2);
-  font-weight: 800;
+  font-weight: 400;
   line-height: var(--lh-tight);
   letter-spacing: var(--tracking-tight);
   color: var(--burgundy);
@@ -745,7 +745,7 @@ main .section:has(.commerce-cart) .default-content-wrapper > h1 {
   margin: 0.6rem 0 0;
   font-family: var(--font-display);
   font-size: var(--fs-h2);
-  font-weight: 800;
+  font-weight: 400;
   line-height: var(--lh-tight);
   letter-spacing: var(--tracking-tight);
   color: var(--burgundy);
@@ -792,7 +792,7 @@ main .section:has(.cards-coffee, .product-list-page) .default-content-wrapper > 
   margin: 0.6rem 0 0;
   font-family: var(--font-display);
   font-size: var(--fs-h3);
-  font-weight: 800;
+  font-weight: 400;
   line-height: var(--lh-tight);
   letter-spacing: var(--tracking-tight);
   color: var(--burgundy);
@@ -1016,7 +1016,7 @@ main .section:has(.article-byline) .default-content-wrapper > h1 {
   margin: 1rem 0 0;
   font-family: var(--font-display);
   font-size: clamp(2.4rem, 1.6rem + 3.2vw, 3.8rem);
-  font-weight: 800;
+  font-weight: 400;
   line-height: 1.04;
   letter-spacing: var(--tracking-tight);
   color: var(--burgundy);
@@ -1035,7 +1035,7 @@ main .section:has(.article-byline) .default-content-wrapper > h2 {
   margin: 2.4rem 0 0.7rem;
   font-family: var(--font-display);
   font-size: 2rem;
-  font-weight: 800;
+  font-weight: 400;
   line-height: 1.2;
   letter-spacing: var(--tracking-tight);
   color: var(--burgundy);
@@ -1084,7 +1084,7 @@ main .section:has(.article-byline) .default-content-wrapper
   margin: 0.02em 0.08em 0 0;
   font-family: var(--font-display);
   font-size: 3.6rem;
-  font-weight: 800;
+  font-weight: 400;
   line-height: 0.82;
   color: var(--burgundy);
 }
@@ -1119,7 +1119,7 @@ main .section:has(.article-byline) .default-content-wrapper > blockquote {
   border-left: 3px solid var(--amber);
   font-family: var(--font-display);
   font-size: var(--fs-h4);
-  font-weight: 600;
+  font-weight: 400;
   line-height: var(--lh-snug);
   color: var(--burgundy);
 }
@@ -1236,7 +1236,7 @@ main .section.voices .default-content-wrapper .prosemirror-editor blockquote > p
   margin: 0;
   font-family: var(--font-display);
   font-size: clamp(1.85rem, 4.2vw, 3.1rem);
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.18;
   letter-spacing: var(--tracking-tight);
   color: var(--burgundy);

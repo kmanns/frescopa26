@@ -35,7 +35,7 @@
 
 .reviews .reviews-aggregate-num {
   font-family: var(--heading-font-family);
-  font-weight: 800;
+  font-weight: 400;
   font-size: var(--fs-h2);
   color: var(--burgundy);
   line-height: 1;

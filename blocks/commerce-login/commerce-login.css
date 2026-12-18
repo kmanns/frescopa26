@@ -69,7 +69,7 @@ main .section > :is(
   margin-top: 0.8rem;
   font-family: var(--font-display);
   font-size: 2.2rem;
-  font-weight: 800;
+  font-weight: 400;
   line-height: 1.05;
   letter-spacing: -0.02em;
   color: var(--burgundy);
@@ -336,5 +336,67 @@ main .section > :is(
 
   .commerce-auth-card form button[type="submit"].dropin-button:hover {
     transform: none;
+  }
+}
+
+/* sample store sign-in / create account forms */
+.commerce-auth--sample .auth-sample-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.commerce-auth--sample .auth-sample-row {
+  display: grid;
+  gap: 1rem;
+}
+
+.commerce-auth--sample .auth-sample-field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.commerce-auth--sample .auth-sample-field label {
+  color: var(--ink);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.commerce-auth--sample .auth-sample-field input {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid var(--sand);
+  border-radius: var(--r-md);
+  padding: 0.8rem 1rem;
+  background-color: #fff;
+  color: var(--ink);
+}
+
+.commerce-auth--sample .auth-sample-field input:focus-visible {
+  border-color: var(--terracotta);
+  outline: 2px solid var(--terracotta-fill);
+}
+
+.commerce-auth--sample .auth-sample-submit {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 0.5rem;
+}
+
+.commerce-auth--sample .auth-sample-switch {
+  margin: 1.25rem 0 0;
+  text-align: center;
+}
+
+.commerce-auth--sample .auth-sample-demo {
+  margin-top: 1rem;
+  border-radius: var(--r-md);
+  padding: 0.75rem 1rem;
+  background-color: var(--paper-2);
+  text-align: center;
+}
+
+@media (min-width: 600px) {
+  .commerce-auth--sample .auth-sample-row {
+    grid-template-columns: 1fr 1fr;
   }
 }

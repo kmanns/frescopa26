@@ -28,7 +28,7 @@ footer .footer .footer-brand .default-content-wrapper > p:first-child:has(pictur
   background: url("/icons/frescopa-logo-light.svg") left center / contain no-repeat;
 }
 
-footer .footer .footer-brand img {
+footer .footer .footer-brand picture img {
   width: auto;
   height: 40px;
   opacity: 0;
@@ -173,4 +173,17 @@ footer .footer .footer-legal > p {
     align-items: center;
     justify-content: space-between;
   }
+}
+
+/* logo authored as an icon (light variant) */
+footer .footer .footer-brand p:has(> a > .icon) a,
+footer .footer .footer-brand .icon {
+  display: block;
+  width: max-content;
+}
+
+footer .footer .footer-brand .icon img {
+  display: block;
+  width: auto;
+  height: 40px;
 }

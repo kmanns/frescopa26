@@ -26,6 +26,7 @@ import {
   runExperimentation,
   runExperimentationLazy,
 } from './experiment-loader.js';
+import { installLocalLinkRewriter } from './local-preview.js';
 import cohortRules from './cohort-rules.js';
 import { runCohorts, rememberVisit, watchSignIn } from './cohorts.js';
 import { previewForce, listenForPicks } from './cohort-preview.js';
@@ -458,6 +459,7 @@ async function loadEager(doc) {
   );
 
   document.documentElement.lang = 'en';
+  installLocalLinkRewriter();
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {
@@ -466,9 +468,12 @@ async function loadEager(doc) {
       await initializeCommerce();
       commerceReady = true;
     } catch (e) {
+      // No commerce backend configured (no /config.json): commerce blocks render
+      // from the sample catalog in scripts/sample-commerce/ instead.
       // eslint-disable-next-line no-console
-      console.error('Error initializing commerce configuration:', e);
+      console.info('No commerce configuration found, using the sample catalog.', e.message);
     }
+    document.documentElement.dataset.commerce = commerceReady ? 'live' : 'sample';
     decorateMain(main);
     // Homepage cohorts: after decoration (sections carry their metadata), before anything shows.
     // Only runs on a page with `Cohorts: on` metadata or inside the cohort experiment.
@@ -484,8 +489,6 @@ async function loadEager(doc) {
         console.error('Error loading commerce:', e);
         loadErrorPage(418);
       }
-    } else if (main.querySelector('.product-details')) {
-      loadErrorPage(418);
     }
     document.body.classList.add('appear');
     await Promise.all([
@@ -532,6 +535,7 @@ async function loadLazy(doc) {
   }
 
   if (commerceReady) await loadCommerceLazy();
+  else import('./sample-commerce/store.js').then((store) => store.startSampleCommerce());
 
   loadCSS(`${window.hlx.codeBasePath}/styles/lazy-styles.css`);
   loadFonts();

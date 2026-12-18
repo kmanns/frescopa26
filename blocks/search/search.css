@@ -184,12 +184,12 @@
   flex: 1;
   font-family: var(--font-display);
   font-size: var(--fs-body-lg);
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .search-trending-price {
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 400;
 }
 
 .search-result {
@@ -209,7 +209,7 @@
 .search-result-label {
   font-family: var(--font-display);
   font-size: var(--fs-body-lg);
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .search-result-sub {

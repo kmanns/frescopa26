@@ -13,7 +13,7 @@ export async function loadNavigation(navMeta, location, loadFragment, languages)
 export function getNavigationTool(href, label, location) {
   const { hash } = new URL(href, location);
   const key = hash.slice(1).toLowerCase();
-  const tools = ['search', 'account', 'cart'];
+  const tools = ['search', 'wishlist', 'account', 'cart'];
   if (tools.includes(key)) return key;
   const labelKey = label.toLowerCase();
   return tools.includes(labelKey) ? labelKey : null;

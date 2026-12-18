@@ -7,6 +7,7 @@ import {
   getLanguageHref,
   getLocalizedLanguages,
   loadLanguages,
+  DEFAULT_LANGUAGES,
   parseLanguageRows,
 } from '../../scripts/languages.js';
 import { getNavigationPath } from '../../blocks/header/navigation.js';
@@ -231,13 +232,13 @@ test('rejects malformed or non-progressing pagination instead of truncating the 
   assert.equal(calls, 2);
 });
 
-test('shares one request across header/footer and retries after a failure', async (t) => {
+test('shares one request across header/footer, falls back to English and retries after a failure', async (t) => {
   let calls = 0;
   t.mock.method(global, 'fetch', async () => {
     calls += 1;
     return calls === 1 ? new Response('', { status: 503 }) : responseFor(LANGUAGE_SHEET);
   });
-  await assert.rejects(loadLanguages(), /HTTP 503/);
+  assert.deepEqual(await loadLanguages(), DEFAULT_LANGUAGES);
   const first = loadLanguages();
   const second = loadLanguages();
   assert.equal(first, second);
