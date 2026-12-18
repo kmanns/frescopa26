@@ -85,7 +85,7 @@
 
 .bundle-cards .bundle-cards-amount {
   font-family: var(--heading-font-family);
-  font-weight: 700;
+  font-weight: 400;
   font-size: var(--fs-h3);
   color: var(--ink);
 }

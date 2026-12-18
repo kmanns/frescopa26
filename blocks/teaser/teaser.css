@@ -1,0 +1,227 @@
+.teaser {
+  --teaser-bg: var(--amber);
+  --teaser-fg: var(--burgundy);
+  --teaser-eyebrow: var(--burgundy);
+
+  position: relative;
+  display: grid;
+  border-radius: var(--r-xl);
+  background-color: var(--teaser-bg);
+  color: var(--teaser-fg);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.teaser.teal {
+  --teaser-bg: var(--teal);
+  --teaser-fg: var(--cream);
+  --teaser-eyebrow: var(--amber);
+}
+
+.teaser.red {
+  --teaser-bg: var(--red);
+  --teaser-fg: var(--cream);
+  --teaser-eyebrow: var(--amber-soft);
+}
+
+.teaser.maroon {
+  --teaser-bg: var(--burgundy);
+  --teaser-fg: var(--cream);
+  --teaser-eyebrow: var(--amber);
+}
+
+.teaser.cream {
+  --teaser-bg: var(--paper-2);
+  --teaser-fg: var(--burgundy);
+  --teaser-eyebrow: var(--terracotta);
+}
+
+.teaser .teaser-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(2rem, 1.2rem + 4vw, 4.5rem);
+}
+
+.teaser .teaser-content > :first-child {
+  margin-top: 0;
+}
+
+.teaser .teaser-content > :last-child {
+  margin-bottom: 0;
+}
+
+.teaser p.teaser-eyebrow {
+  margin: 0 0 0.9rem;
+  color: var(--teaser-eyebrow);
+  font-size: var(--fs-caps);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.teaser h1,
+.teaser h2,
+.teaser h3 {
+  max-width: 16ch;
+  margin: 0 0 0.6em;
+  color: var(--teaser-fg);
+  font-weight: 400;
+  text-wrap: balance;
+}
+
+.teaser h1 {
+  font-size: clamp(2.4rem, 1.4rem + 4vw, 4.4rem);
+}
+
+.teaser h2 {
+  font-size: clamp(2rem, 1.3rem + 2.8vw, 3.4rem);
+}
+
+.teaser p {
+  max-width: 46ch;
+  color: var(--teaser-fg);
+  font-size: var(--fs-body-lg);
+  opacity: 0.92;
+}
+
+.teaser .teaser-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.teaser .teaser-actions p {
+  margin: 0;
+}
+
+.teaser p.button-wrapper,
+.teaser p.button-container {
+  opacity: 1;
+}
+
+.teaser a.button:any-link {
+  border-color: var(--burgundy);
+  background-color: var(--burgundy);
+  color: var(--cream);
+}
+
+.teaser a.button:any-link:hover {
+  border-color: var(--charcoal);
+  background-color: var(--charcoal);
+}
+
+.teaser a.button.secondary:any-link {
+  border-color: currentcolor;
+  background-color: transparent;
+  color: var(--teaser-fg);
+}
+
+.teaser a.button.secondary:any-link:hover {
+  background-color: rgb(255 255 255 / 14%);
+}
+
+.teaser:is(.teal, .red, .maroon) a.button:not(.secondary):any-link {
+  border-color: var(--cream);
+  background-color: var(--cream);
+  color: var(--burgundy);
+}
+
+.teaser:is(.teal, .red, .maroon) a.button:not(.secondary):any-link:hover {
+  border-color: #fff;
+  background-color: #fff;
+}
+
+.teaser .teaser-media {
+  position: relative;
+  min-height: 260px;
+}
+
+.teaser .teaser-media picture,
+.teaser .teaser-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.teaser .teaser-media img {
+  object-fit: cover;
+}
+
+/* focus-right / focus-left: keep that side of a wide image in view */
+.teaser.focus-right .teaser-media img {
+  object-position: 88% center;
+}
+
+.teaser.focus-left .teaser-media img {
+  object-position: left center;
+}
+
+/* cover: the image fills the banner, text sits on top */
+.teaser.cover .teaser-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  min-height: 0;
+}
+
+.teaser.cover .teaser-media img {
+  object-position: right center;
+}
+
+.teaser.cover .teaser-content {
+  min-height: clamp(320px, 28vw, 460px);
+}
+
+/* scrim between the image and the text, in the banner colour */
+.teaser.cover::after {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--teaser-bg) 92%, transparent) 55%, color-mix(in srgb, var(--teaser-bg) 40%, transparent));
+  content: "";
+  pointer-events: none;
+}
+
+.teaser.no-media .teaser-content {
+  align-items: flex-start;
+}
+
+.teaser.centered .teaser-content {
+  align-items: center;
+  text-align: center;
+}
+
+.teaser.centered :is(h1, h2, h3, p) {
+  margin-inline: auto;
+}
+
+.teaser.centered .teaser-actions {
+  justify-content: center;
+}
+
+@media (width >= 900px) {
+  .teaser:not(.cover, .no-media) {
+    grid-template-columns: 1.05fr 1fr;
+    min-height: 460px;
+  }
+
+  .teaser.tall:not(.cover, .no-media) {
+    min-height: 560px;
+  }
+
+  .teaser.reverse:not(.cover) .teaser-media {
+    order: -1;
+  }
+
+  .teaser.cover .teaser-content {
+    max-width: 50%;
+  }
+
+  .teaser.cover::after {
+    background: linear-gradient(90deg, var(--teaser-bg) 34%, color-mix(in srgb, var(--teaser-bg) 55%, transparent) 50%, transparent 68%);
+  }
+}

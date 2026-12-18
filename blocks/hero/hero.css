@@ -126,7 +126,7 @@
 .hero.block h2 {
   margin: 1.1rem 0 0;
   font-family: var(--font-display);
-  font-weight: 800;
+  font-weight: 400;
   line-height: var(--lh-tight);
   letter-spacing: var(--tracking-tight);
   color: var(--cream);

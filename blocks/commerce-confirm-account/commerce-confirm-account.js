@@ -3,7 +3,7 @@ import { render as authRenderer } from '@dropins/storefront-auth/render.js';
 import { checkIsAuthenticated } from '../../scripts/commerce.js';
 import {
   buildAuthCard, getReturnPath, stabilizePasswordInput, syncAriaInvalid,
-} from '../commerce-login/commerce-login.js';
+} from '../commerce-login/auth-card.js';
 
 // Initialize
 import '../../scripts/initializers/auth.js';

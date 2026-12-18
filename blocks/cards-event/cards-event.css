@@ -50,7 +50,7 @@
   margin: 0;
   font-family: var(--font-display);
   font-size: 1.3rem; /* source 20.8px */
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.15;
   letter-spacing: -0.02em; /* source -0.416px */
   color: var(--burgundy);
@@ -88,6 +88,6 @@
 .cards-event .cards-event-price {
   font-family: var(--font-display);
   font-size: 1rem; /* source 16px */
-  font-weight: 700;
+  font-weight: 400;
   color: var(--ink);
 }

@@ -31,6 +31,8 @@ export default async function decorate(block) {
   // build the newsletter signup form inside the brand section (kept out of the
   // portable fragment because DA/EDS strips form controls)
   const brand = footer.querySelector('.footer-brand');
+  const homeLink = brand?.querySelector('a');
+  if (homeLink && !homeLink.textContent.trim()) homeLink.setAttribute('aria-label', 'Fréscopa home');
   if (brand) {
     const signup = document.createElement('form');
     signup.className = 'footer-signup';

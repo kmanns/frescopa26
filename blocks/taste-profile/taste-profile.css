@@ -14,7 +14,7 @@
 .taste-profile-copy h2 {
   margin: 1rem 0 0;
   font-size: var(--fs-h2);
-  font-weight: 800;
+  font-weight: 400;
   line-height: var(--lh-tight);
   letter-spacing: var(--tracking-tight);
   color: var(--burgundy);
@@ -136,7 +136,7 @@
   margin: 0;
   font-family: var(--font-display);
   font-size: var(--fs-h4);
-  font-weight: 800;
+  font-weight: 400;
   line-height: var(--lh-snug);
   color: var(--burgundy);
 }

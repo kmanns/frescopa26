@@ -89,7 +89,7 @@
 .spec-table .spec-table-inbox h3 {
   font-family: var(--heading-font-family);
   font-size: var(--fs-h4);
-  font-weight: 700;
+  font-weight: 400;
   color: var(--burgundy);
   margin: 0 0 1.2rem;
 }

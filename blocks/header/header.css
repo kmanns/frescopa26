@@ -929,3 +929,90 @@ body:has(main > .section:first-child .hero.block) header nav .nav-tools .nav-lan
     max-width: 100%;
   }
 }
+
+/* promo bar (optional fourth nav section) */
+header .nav-promo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem 1.25rem;
+  box-sizing: border-box;
+  min-height: var(--promo-height);
+  padding: 0.35rem var(--gutter);
+  background-color: var(--red);
+  color: var(--cream);
+  font-size: var(--fs-label);
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+header .nav-promo > div {
+  display: contents;
+}
+
+header .nav-promo p {
+  margin: 0;
+  color: inherit;
+}
+
+/* stylelint-disable-next-line no-descending-specificity */
+header .nav-promo a:any-link {
+  color: var(--amber-soft);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-decoration: underline;
+  text-transform: uppercase;
+  text-underline-offset: 3px;
+}
+
+/* stylelint-disable-next-line no-descending-specificity */
+header .nav-promo a:hover {
+  color: #fff;
+}
+
+@media (width < 600px) {
+  header .nav-promo p:last-child:not(:first-child) {
+    display: none;
+  }
+}
+
+/* wishlist tool: saved-items badge */
+header nav .nav-tools .nav-wishlist-link {
+  position: relative;
+}
+
+header nav .nav-tools .nav-wishlist-link[data-count]::after {
+  content: attr(data-count);
+  position: absolute;
+  top: -7px;
+  left: 12px;
+  box-sizing: border-box;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background-color: var(--red);
+  color: var(--cream);
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+  line-height: 18px;
+  text-align: center;
+}
+
+/* logo authored as an icon */
+header nav .nav-brand .icon {
+  display: block;
+  width: 128px;
+  height: auto;
+}
+
+/* stylelint-disable-next-line no-descending-specificity */
+header nav .nav-brand .icon img {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  max-height: none;
+}

@@ -204,7 +204,7 @@
   padding: 0 1rem;
   font-family: var(--font-display);
   font-size: var(--fs-h4);
-  font-weight: 700;
+  font-weight: 400;
   line-height: var(--lh-snug);
   color: var(--burgundy);
   text-align: center;
@@ -253,7 +253,7 @@
   margin: 0.4rem 0 0;
   font-family: var(--font-display);
   font-size: var(--fs-h4);
-  font-weight: 700;
+  font-weight: 400;
   line-height: var(--lh-snug);
   letter-spacing: var(--tracking-tight);
   color: var(--burgundy);
@@ -316,7 +316,7 @@
 .product-list-page .plp-card-price {
   font-family: var(--font-display);
   font-size: var(--fs-h4);
-  font-weight: 700;
+  font-weight: 400;
   line-height: var(--lh-body);
   white-space: nowrap;
   color: var(--ink);
@@ -566,5 +566,70 @@
 
   .product-list-page .product-discovery-product-list__grid {
     grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* sample catalog listing */
+.product-list-page.product-list-page--sample .plp-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: var(--space-md);
+}
+
+.product-list-page--sample .plp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.product-list-page--sample .plp-chips:empty {
+  display: none;
+}
+
+.product-list-page--sample .plp-count {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+}
+
+.product-list-page--sample .plp-count--hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.product-list-page--sample .plp-sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-left: auto;
+  color: var(--ink-soft);
+  font-size: var(--fs-sm);
+}
+
+.product-list-page--sample .plp-sort select {
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  padding: 0.5em 2.2em 0.5em 1em;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='14' height='14' fill='none' stroke='%2358181d' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 0.9em center;
+  color: var(--ink);
+  font: inherit;
+  appearance: none;
+  cursor: pointer;
+}
+
+@media (width >= 900px) {
+  .product-list-page--sample .sample-product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (width >= 1200px) {
+  .product-list-page--sample .sample-product-grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }

@@ -137,7 +137,7 @@
   margin: 0;
   font-family: var(--font-display);
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.16;
   letter-spacing: var(--tracking-tight);
   color: var(--burgundy);

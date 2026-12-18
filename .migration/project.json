@@ -2,9 +2,10 @@
   "type": "doc",
   "sites": {
     "frescopa26": {
-      "previewOrg": "markszulc",
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json",
+      "previewOrg": "kmanns",
       "previewSite": "frescopa26",
-      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
+      "contentHostUrl": "https://content.da.live/kmanns/frescopa26/"
     }
   }
 }

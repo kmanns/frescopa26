@@ -106,7 +106,7 @@
 
 .product-hero .product-hero-name {
   font-family: var(--heading-font-family);
-  font-weight: 800;
+  font-weight: 400;
   font-size: var(--fs-h1);
   line-height: var(--lh-tight);
   color: var(--burgundy);
@@ -155,7 +155,7 @@
 
 .product-hero .product-hero-amount {
   font-family: var(--heading-font-family);
-  font-weight: 700;
+  font-weight: 400;
   font-size: var(--fs-h3);
   color: var(--ink);
 }

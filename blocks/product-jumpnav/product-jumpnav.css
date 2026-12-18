@@ -24,7 +24,7 @@
 
 .product-jumpnav .product-jumpnav-hint {
   font-family: var(--heading-font-family);
-  font-weight: 700;
+  font-weight: 400;
   font-size: var(--fs-body-lg);
   color: var(--burgundy);
 }

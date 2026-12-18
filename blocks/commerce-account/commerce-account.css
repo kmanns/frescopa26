@@ -1,0 +1,169 @@
+.commerce-account .account-hero {
+  margin-bottom: var(--space-lg);
+}
+
+.commerce-account .account-eyebrow {
+  margin: 0;
+  color: var(--terracotta);
+  font-size: var(--fs-caps);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.commerce-account .account-title {
+  margin: 0.4rem 0;
+  color: var(--burgundy);
+  font-size: var(--fs-h2);
+  font-weight: 400;
+}
+
+.commerce-account .account-lede {
+  max-width: 56ch;
+  margin: 0;
+}
+
+.commerce-account .account-grid {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.commerce-account .account-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--r-xl);
+  padding: var(--space-md);
+  background-color: #fff;
+}
+
+.commerce-account .account-card-title {
+  margin: 0;
+  font-size: var(--fs-h4);
+}
+
+.commerce-account .account-card p {
+  margin: 0;
+}
+
+.commerce-account .account-order-list,
+.commerce-account .account-saved {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.commerce-account .account-order {
+  border-bottom: 1px solid var(--line);
+  padding: 0.9rem 0;
+}
+
+.commerce-account .account-order:last-child {
+  border-bottom: 0;
+}
+
+.commerce-account .account-order-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--ink);
+}
+
+.commerce-account .account-order-status {
+  border-radius: var(--r-pill);
+  padding: 0.15em 0.7em;
+  background-color: var(--amber-soft);
+  color: var(--burgundy);
+  font-size: var(--fs-caps);
+  font-weight: 600;
+}
+
+.commerce-account .account-order-meta {
+  margin-top: 0.2rem;
+  font-size: var(--fs-sm);
+}
+
+.commerce-account .account-order-thumbs {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+
+.commerce-account .account-order-thumbs img {
+  display: block;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--r-sm);
+  background-color: var(--paper-2);
+  object-fit: contain;
+}
+
+.commerce-account .account-details {
+  width: 100%;
+  margin: 0;
+}
+
+.commerce-account .account-details div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--line);
+  padding: 0.6rem 0;
+}
+
+.commerce-account .account-details dt {
+  color: var(--ink-soft);
+}
+
+.commerce-account .account-details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: var(--ink);
+  text-align: right;
+}
+
+.commerce-account .account-saved {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.commerce-account .account-saved a:any-link {
+  display: grid;
+  gap: 0.35rem;
+  color: var(--burgundy);
+  font-size: var(--fs-sm);
+}
+
+.commerce-account .account-saved img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--r-md);
+  aspect-ratio: 1;
+  background-color: var(--paper-2);
+  object-fit: contain;
+}
+
+.commerce-account > .sample-note {
+  margin-top: var(--space-md);
+}
+
+@media (width >= 900px) {
+  .commerce-account .account-grid {
+    grid-template-columns: 1.4fr 1fr;
+    align-items: start;
+  }
+
+  .commerce-account .account-orders {
+    grid-row: span 2;
+    align-self: stretch;
+  }
+
+  .commerce-account .account-orders:has(.account-order-list) {
+    align-self: start;
+  }
+}

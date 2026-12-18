@@ -1,31 +1,13 @@
-import { SignUp } from '@dropins/storefront-auth/containers/SignUp.js';
-import { render as authRenderer } from '@dropins/storefront-auth/render.js';
-import {
-  CUSTOMER_LOGIN_PATH,
-  checkIsAuthenticated,
-  authPrivacyPolicyConsentSlot,
-} from '../../scripts/commerce.js';
-import {
-  buildAuthCard, getReturnPath, syncAriaInvalid, withReturnUrl,
-} from '../commerce-login/commerce-login.js';
+import { isSampleCommerce } from '../../scripts/sample-commerce/store.js';
 
-// Initialize
-import '../../scripts/initializers/auth.js';
-
+/**
+ * Renders with the Adobe Commerce drop-ins when the site has a commerce backend
+ * configured, otherwise from the sample catalog (scripts/sample-commerce/).
+ * @param {Element} block The block element
+ */
 export default async function decorate(block) {
-  if (checkIsAuthenticated()) {
-    window.location.href = getReturnPath();
-  } else {
-    const formContainer = buildAuthCard(block);
-    syncAriaInvalid(block);
-    await authRenderer.render(SignUp, {
-      requireRetypePassword: true,
-      hideCloseBtnOnEmailConfirmation: true,
-      routeSignIn: () => withReturnUrl(CUSTOMER_LOGIN_PATH),
-      routeRedirectOnSignIn: () => getReturnPath(),
-      slots: {
-        ...authPrivacyPolicyConsentSlot,
-      },
-    })(formContainer);
-  }
+  const { default: render } = isSampleCommerce()
+    ? await import('./commerce-create-account-sample.js')
+    : await import('./commerce-create-account-live.js');
+  return render(block);
 }
